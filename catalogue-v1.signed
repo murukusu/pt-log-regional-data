@@ -1,0 +1,371 @@
+PTLRCAT1_t;ÑÂ˙¯|LrA‘Ÿ;=ºÌäJ£~u˚»È*ÙR¥ÍPëºCúƒügs≈ßâ≤"íês‹ÑIg£Ü..]◊W
+{
+  "schema": "ptlog.regional-catalogue.v1",
+  "catalogueVersion": 2026121501,
+  "publishedAt": "2026-12-15T00:00:00Z",
+  "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/blob/7c1baba015d9f76c630d2f7497b5d5517a43e600/LICENCES.md",
+  "integrity": "SHA-256",
+  "publisherAuthentication": "NONE",
+  "regions": [
+    {
+      "regionId": "fi-uusimaa",
+      "label": {
+        "fi": "Uusimaa",
+        "sv": "Nyland",
+        "en": "Uusimaa"
+      },
+      "boundary": {
+        "definition": "OSM admin level 4, relation 37355",
+        "bbox": [
+          22.6589293,
+          59.6110023,
+          26.6561488,
+          60.840852
+        ],
+        "polygonSha256": "f8c44003bec6142c207c4dfe1cda07a8a487a4456ed0d5373fa73262ac178086"
+      },
+      "packages": [
+        {
+          "packageId": "fi-uusimaa.basemap.20261203",
+          "series": "fi-uusimaa.basemap",
+          "kind": "MAP_TILES",
+          "format": "pmtiles-v3",
+          "schemaId": "protomaps-basemap-v4",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-basemap-v1-20261203/uusimaa-protomaps-v4.15.2-20261203-z0-15.pmtiles",
+          "coverage": {
+            "bbox": [
+              22.6589293,
+              59.6110023,
+              26.6561488,
+              60.840852
+            ],
+            "minZoom": 0,
+            "maxZoom": 15,
+            "definition": "uusimaa boundary",
+            "coverageAsset": "uusimaa-coverage.geojson"
+          },
+          "source": {
+            "provider": "Protomaps v4.15.2 daily build and OpenStreetMap contributors",
+            "identity": "https://build.protomaps.com/20261203.pmtiles BLAKE3 7a5877b665aea4b4bf2bb5fefd5e0e38dc85130529eb20d348611249b08a60e5",
+            "dataTimestamp": "2026-12-03T04:00:00Z",
+            "generator": "go-pmtiles 1.31.2 extract --maxzoom=15",
+            "datasetDates": {
+              "protomaps": "2026-12-03",
+              "osmReplication": "2026-12-03T04:00:00Z"
+            }
+          },
+          "licence": {
+            "data": "ODbL-1.0; CC-BY-4.0",
+            "attribution": "¬© OpenStreetMap contributors; ESA WorldCover (CC BY 4.0); Natural Earth (public domain)",
+            "notes": "Upstream Produced Work; complete regional PMTiles made available with ODbL notices."
+          },
+          "styleKit": {
+            "id": "ptlog-protomaps-v4",
+            "minVersion": 1
+          },
+          "bytes": 168304057,
+          "sha256": "74b0cc2e0b2149acf367edc0c8ff53817880580ad2c849523dea18efa808ba79",
+          "tileCount": 59315,
+          "fileName": "uusimaa-protomaps-v4.15.2-20261203-z0-15.pmtiles",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-12-03",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-basemap-v1-20261203/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-basemap-v1-20261203/fi-uusimaa.basemap.20261203.json"
+        },
+        {
+          "packageId": "fi-uusimaa.contours.20261204",
+          "series": "fi-uusimaa.contours",
+          "kind": "MAP_OVERLAY",
+          "format": "pmtiles-v3",
+          "schemaId": "ptlog-contours-v1",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-contours-v1-20261204/uusimaa-contours-nls10m-5m-z11-14.pmtiles",
+          "coverage": {
+            "bbox": [
+              22.6589293,
+              59.6110023,
+              26.6561488,
+              60.840852
+            ],
+            "minZoom": 11,
+            "maxZoom": 14,
+            "intervalMetres": [
+              5,
+              10
+            ],
+            "definition": "Region land mask",
+            "coverageAsset": "uusimaa-coverage.geojson"
+          },
+          "source": {
+            "provider": "National Land Survey of Finland with CSC/Paituli where documented",
+            "identity": "Elevation model 10 m, ETRS89 / TM35FIN, N2000; exact sheet identities in the per-region receipt",
+            "dataTimestamp": "2026-11-28",
+            "sourceEditions": "2019 mirror and 2026-10/11 NLS deliveries",
+            "generator": "Marching squares, Planetiler 0.11.1 and go-pmtiles 1.31.2",
+            "receiptAsset": "uusimaa-dem-sheet-receipt.json",
+            "retainedSheetAsset": "uusimaa-retained-nls10m-sheets.tar",
+            "clippingMask": {
+              "asset": "uusimaa-land-mask-epsg3067.wkb.gz",
+              "licence": "ODbL-1.0",
+              "format": "WKB+gzip",
+              "crs": "EPSG:3067",
+              "bytes": 19551399,
+              "sha256": "aa9c6ed512d52ab971cf862dc3c7fa67d5b4250d9ed9b2290338fb7bb21218fb"
+            },
+            "datasetDates": {
+              "nlsDeliveryMonths": [
+                "2026-10",
+                "2026-11"
+              ],
+              "cscPaituliMirrorEdition": "2019"
+            }
+          },
+          "licence": {
+            "data": "CC-BY-4.0; ODbL-1.0 for the OSM-derived clipping mask",
+            "attribution": "Contains data from National Land Survey of Finland Elevation model 10 m (2019 mirror and 2026-10/11 NLS deliveries, CC BY 4.0); water and boundaries ¬© OpenStreetMap contributors (ODbL 1.0)."
+          },
+          "styleKit": {
+            "id": "ptlog-protomaps-v4",
+            "minVersion": 1
+          },
+          "bytes": 49711559,
+          "sha256": "60643511731e3a9e4ce9c03688b4ed4a84a65dbedaebbdfe133a756de37aab90",
+          "tileCount": 10889,
+          "fileName": "uusimaa-contours-nls10m-5m-z11-14.pmtiles",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-12-04",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-contours-v1-20261204/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-contours-v1-20261204/fi-uusimaa.contours.20261204.json"
+        },
+        {
+          "packageId": "fi-uusimaa-east.routing-terrain.20261214",
+          "series": "fi-uusimaa-east.routing-terrain",
+          "kind": "REGIONAL_BUNDLE",
+          "format": "ptregion-v1",
+          "schemaId": "ptlog.regional-bundle.v1",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-east-routing-terrain-v1-20261214/fi-uusimaa-east-2026-12-14.ptregion",
+          "coverage": {
+            "bbox": [
+              25.1315,
+              60.1033,
+              26.5463,
+              60.8482
+            ],
+            "coverageAsset": "uusimaa-east-coverage.geojson"
+          },
+          "source": {
+            "provider": "OpenStreetMap via Geofabrik and National Land Survey of Finland",
+            "identity": "finland-261214.osm.pbf SHA-256 fbdc76b04a68fafb3fc3c92e9165c8f18dea7fc8eeec0422bc2ca07417f75067; see component metadata for exact mapper and NLS sheet lineage",
+            "dataTimestamp": "2026-12-14",
+            "generator": "OSM routing topology with NLS planned and coordinate elevation components",
+            "mapperVersion": "042.5.2-mapper-v2",
+            "mappingContractVersion": "mapping-contract-v2",
+            "nlsDelivery": "2026-12-15",
+            "completeDerivativeDatabaseAsset": "uusimaa-east-topology-f427a2723a44.ptlogtopo",
+            "datasetDates": {
+              "openStreetMap": "2026-12-14",
+              "nlsDelivery": "2026-12-15"
+            }
+          },
+          "licence": {
+            "data": "ODbL-1.0; CC-BY-4.0",
+            "attribution": "¬© OpenStreetMap contributors, ODbL 1.0, processed via Geofabrik; National Land Survey of Finland Elevation model 10 m (CC BY 4.0). NLS deliveries 2026-10 to 2026-12-15."
+          },
+          "bytes": 148512006,
+          "sha256": "2b42d6c65f28ab4f441e50e2b58993e84df87c083c339e080054dd2a40834254",
+          "releaseId": "c7c9b71bc5248186efdf5126f49f6c87d81a5cc63de5a2ca2f23b0cd1a142dc4",
+          "contentRegionId": "fi-uusimaa-east-2026-12-14",
+          "fileName": "fi-uusimaa-east-2026-12-14.ptregion",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-12-15",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-east-routing-terrain-v1-20261214/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-uusimaa-east-routing-terrain-v1-20261214/fi-uusimaa-east.routing-terrain.20261214.json"
+        }
+      ]
+    },
+    {
+      "regionId": "fi-varkaus",
+      "label": {
+        "fi": "Varkaus ja l√§hialueet",
+        "sv": "Varkaus med omnejd",
+        "en": "Varkaus and surroundings"
+      },
+      "boundary": {
+        "definition": "Varkaus regional coverage rectangle",
+        "bbox": [
+          27.5,
+          62.04,
+          28.54,
+          62.63
+        ],
+        "polygonSha256": "f7aecd82f8844e444947677e8cbae1b13d6deca8dcd4b83840a380d4b2df221f"
+      },
+      "packages": [
+        {
+          "packageId": "fi-varkaus.basemap.20261203",
+          "series": "fi-varkaus.basemap",
+          "kind": "MAP_TILES",
+          "format": "pmtiles-v3",
+          "schemaId": "protomaps-basemap-v4",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-basemap-v1-20261203/varkaus-protomaps-v4.15.2-20261203-z0-15.pmtiles",
+          "coverage": {
+            "bbox": [
+              27.5,
+              62.04,
+              28.54,
+              62.63
+            ],
+            "minZoom": 0,
+            "maxZoom": 15,
+            "definition": "varkaus boundary",
+            "coverageAsset": "varkaus-coverage.geojson"
+          },
+          "source": {
+            "provider": "Protomaps v4.15.2 daily build and OpenStreetMap contributors",
+            "identity": "https://build.protomaps.com/20261203.pmtiles BLAKE3 7a5877b665aea4b4bf2bb5fefd5e0e38dc85130529eb20d348611249b08a60e5",
+            "dataTimestamp": "2026-12-03T04:00:00Z",
+            "generator": "go-pmtiles 1.31.2 extract --maxzoom=15",
+            "datasetDates": {
+              "protomaps": "2026-12-03",
+              "osmReplication": "2026-12-03T04:00:00Z"
+            }
+          },
+          "licence": {
+            "data": "ODbL-1.0; CC-BY-4.0",
+            "attribution": "¬© OpenStreetMap contributors; ESA WorldCover (CC BY 4.0); Natural Earth (public domain)",
+            "notes": "Upstream Produced Work; complete regional PMTiles made available with ODbL notices."
+          },
+          "styleKit": {
+            "id": "ptlog-protomaps-v4",
+            "minVersion": 1
+          },
+          "bytes": 19707248,
+          "sha256": "afa6516c069e5d20032e50a2d21e9527d5ca52b4d7ede98cc991f9a1e11bcf8a",
+          "tileCount": 14988,
+          "fileName": "varkaus-protomaps-v4.15.2-20261203-z0-15.pmtiles",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-12-04",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-basemap-v1-20261203/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-basemap-v1-20261203/fi-varkaus.basemap.20261203.json"
+        },
+        {
+          "packageId": "fi-varkaus.contours.20261204",
+          "series": "fi-varkaus.contours",
+          "kind": "MAP_OVERLAY",
+          "format": "pmtiles-v3",
+          "schemaId": "ptlog-contours-v1",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-contours-v1-20261204/varkaus-contours-nls10m-5m-z11-14.pmtiles",
+          "coverage": {
+            "bbox": [
+              27.5,
+              62.04,
+              28.54,
+              62.63
+            ],
+            "minZoom": 11,
+            "maxZoom": 14,
+            "intervalMetres": [
+              5,
+              10
+            ],
+            "definition": "Region land mask",
+            "coverageAsset": "varkaus-coverage.geojson"
+          },
+          "source": {
+            "provider": "National Land Survey of Finland with CSC/Paituli where documented",
+            "identity": "Elevation model 10 m, ETRS89 / TM35FIN, N2000; exact sheet identities in the per-region receipt",
+            "dataTimestamp": "2026-11-28",
+            "sourceEditions": "2026-11 NLS delivery",
+            "generator": "Marching squares, Planetiler 0.11.1 and go-pmtiles 1.31.2",
+            "receiptAsset": "varkaus-dem-sheet-receipt.json",
+            "retainedSheetAsset": "varkaus-retained-nls10m-sheets.tar",
+            "clippingMask": {
+              "asset": "varkaus-land-mask-epsg3067.wkb.gz",
+              "licence": "ODbL-1.0",
+              "format": "WKB+gzip",
+              "crs": "EPSG:3067",
+              "bytes": 3069318,
+              "sha256": "b6dd8a0469f8da4268a789579e89b13a82644e4236a399f7493b220772df82d0"
+            },
+            "datasetDates": {
+              "nlsDeliveryMonths": [
+                "2026-11"
+              ]
+            }
+          },
+          "licence": {
+            "data": "CC-BY-4.0; ODbL-1.0 for the OSM-derived clipping mask",
+            "attribution": "Contains data from National Land Survey of Finland Elevation model 10 m (2026-11 NLS delivery, CC BY 4.0); water and boundaries ¬© OpenStreetMap contributors (ODbL 1.0)."
+          },
+          "styleKit": {
+            "id": "ptlog-protomaps-v4",
+            "minVersion": 1
+          },
+          "bytes": 13348148,
+          "sha256": "3a1f8da91e395030dc1f9687bcee4d16f008df0477677dfa626a1baef38d2952",
+          "tileCount": 3787,
+          "fileName": "varkaus-contours-nls10m-5m-z11-14.pmtiles",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-12-04",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-contours-v1-20261204/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-contours-v1-20261204/fi-varkaus.contours.20261204.json"
+        },
+        {
+          "packageId": "fi-varkaus.routing-terrain.20261128",
+          "series": "fi-varkaus.routing-terrain",
+          "kind": "REGIONAL_BUNDLE",
+          "format": "ptregion-v1",
+          "schemaId": "ptlog.regional-bundle.v1",
+          "version": 1,
+          "supersedes": null,
+          "url": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-routing-terrain-v1-20261128/fi-varkaus-2026-11-28.ptregion",
+          "coverage": {
+            "bbox": [
+              27.5,
+              62.04,
+              28.54,
+              62.63
+            ],
+            "coverageAsset": "varkaus-coverage.geojson"
+          },
+          "source": {
+            "provider": "OpenStreetMap via Geofabrik and National Land Survey of Finland",
+            "identity": "finland-260912.osm.pbf SHA-256 57593e59794a397551a6815c74edb3917143e247d1d2fa2e605cddeefe6137d6; see component metadata for exact mapper and NLS sheet lineage",
+            "dataTimestamp": "2026-09-12",
+            "generator": "OSM routing topology with NLS planned and coordinate elevation components",
+            "mapperVersion": "042.5.2-mapper-v2",
+            "mappingContractVersion": "mapping-contract-v2",
+            "nlsDelivery": "2026-11-28",
+            "completeDerivativeDatabaseAsset": "varkaus-topology-7e38cdb5b838.ptlogtopo",
+            "datasetDates": {
+              "openStreetMap": "2026-09-12",
+              "nlsDelivery": "2026-11-28"
+            }
+          },
+          "licence": {
+            "data": "ODbL-1.0; CC-BY-4.0",
+            "attribution": "¬© OpenStreetMap contributors, ODbL 1.0, processed via Geofabrik; National Land Survey of Finland Elevation model 10 m (CC BY 4.0). NLS delivery 2026-11-28."
+          },
+          "bytes": 117633591,
+          "sha256": "58911c717a11e9d86df42fbc387d8cdeb3b0adf8a798ff1e6ab167355d88dde5",
+          "releaseId": "6365906413a722b637251308f7a49b788f3266fe05366c93db1c0362761b1da7",
+          "contentRegionId": "fi-varkaus-2026-11-28",
+          "fileName": "fi-varkaus-2026-11-28.ptregion",
+          "visibility": "PUBLIC",
+          "productionDate": "2026-11-28",
+          "licenceNotesUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-routing-terrain-v1-20261128/LICENCES.md",
+          "manifestUrl": "https://github.com/murukusu/pt-log-regional-data/releases/download/rd-varkaus-routing-terrain-v1-20261128/fi-varkaus.routing-terrain.20261128.json"
+        }
+      ]
+    }
+  ]
+}
